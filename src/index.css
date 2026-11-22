@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #120f0d;
+    --bg-card: #1c1815;
+    --bg-card-hover: #26211d;
+    --gold: #c3a47b;
+    --gold-light: #dfc8a7;
+    --gold-dark: #9f8158;
+    --cream: #f7f4ee;
+    --cream-muted: #c7beaf;
+    --terracotta: #d97757;
+    --terracotta-dark: #b85b3d;
+    --sage: #7f9976;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Baskerville, Georgia, serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--cream);
+    font-family: var(--serif);
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom utility styles */
+.font-serif {
+  font-family: var(--serif);
+}
+
+.font-sans-ui {
+  font-family: var(--sans);
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.bg-gold {
+  background-color: var(--gold);
+}
+
+.border-gold {
+  border-color: var(--gold);
+}
+
+.shader-frame {
+  position: relative;
+  width: 100%;
+  height: 640px;
+  min-height: 540px;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 40%, #2a221b 0%, #120f0d 100%);
+  border: 1px solid rgba(195, 164, 123, 0.2);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+@media (max-width: 768px) {
+  .shader-frame {
+    height: 480px;
+    min-height: 400px;
+  }
+}
+
+/* Scrollbar aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #120f0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #383029;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c3a47b;
+}
